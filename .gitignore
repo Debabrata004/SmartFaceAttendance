@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+
+.env
+
+.vscode/
+
+uploads/
+
+unknown_faces/
+
+attendance/
+
+*.db
+
+*.sqlite3
